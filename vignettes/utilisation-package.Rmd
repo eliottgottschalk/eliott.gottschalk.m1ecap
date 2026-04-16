@@ -1,19 +1,10 @@
 ---
-title: "utilisation-package"
+title: "Utilisation du package"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{utilisation-package}
+  %\VignetteIndexEntry{Utilisation du package}
   %\VignetteEngine{knitr::rmarkdown}
-  %\VignetteEncoding{UTF-8}
 ---
 
-```{r, include = FALSE}
-knitr::opts_chunk$set(
-  collapse = TRUE,
-  comment = "#>"
-)
-```
-
-```{r setup}
-library(eliott.gottschalk.M1ecap)
-```
+```{r}
+library(eliott.gottschalk.m1ecap)

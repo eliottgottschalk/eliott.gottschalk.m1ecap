@@ -1,13 +1,13 @@
 Package: eliott.gottschalk.m1ecap
 Type: Package
-Title: examen R
+Title: eliott.gottschalk.m1ecap
 Version: 0.1.0
-Authors@R: c(
+Authors@R: 
     person(
-      "Gottschalk", "Eliott",
+      "Eliott", "Gottschalk",
+      email = "eliott.gottschalk@gmail.com",
       role = c("aut", "cre")
     )
-  )
 Description: More about what it does (maybe more than one line).
     Continuation lines should be indented.
 License: MIT + file LICENSE
