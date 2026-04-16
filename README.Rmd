@@ -1,0 +1,17 @@
+---
+title: "README"
+output: github_document
+---
+
+# eliott.gottschalk.m1ecap
+
+Package d'examen réalisé dans le cadre du module R avancé.
+
+Ce package utilise le jeu de données `starwars` du package `dplyr`,
+reconditionné sous le nom `base`.
+
+## Fonctions principales
+
+- `filtre_base()` : filtre les observations selon l'espèce et la taille.
+- `stats_base()` : calcule une statistique de taille par espèce.
+- `plot_base()` : produit un graphique `ggplot2` des résultats.
